@@ -1,0 +1,16 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editor / IDE
+.idea/
+.vscode/
+*.iml
+
+# Local data — the SQL dumps are kept under data/, but ignore any
+# personally-edited copies or downloaded archives.
+*.dump
+*.bak

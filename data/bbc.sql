@@ -1,0 +1,56 @@
+-- BBC table fixture for SQL Zoo quiz verification
+-- Used by: SELECT Quiz, BBC Quiz, Nested SELECT Quiz, SUM and COUNT Quiz
+
+DROP TABLE IF EXISTS bbc;
+CREATE TABLE bbc (
+  name        VARCHAR(50),
+  region      VARCHAR(60),
+  area        INT,
+  population  INT,
+  gdp         BIGINT
+);
+
+INSERT INTO bbc (name, region, area, population, gdp) VALUES
+  ('Afghanistan', 'South Asia',         652225,    26000000,             NULL),
+  ('Albania',     'Europe',              28728,     3200000,      6656000000),
+  ('Algeria',     'Middle East',       2400000,    32900000,     75012000000),
+  ('Andorra',     'Europe',                468,       64000,             NULL),
+  ('Bangladesh',  'South Asia',         143998,   152600000,     67144000000),
+  ('Benin',       'Africa',             112622,     8500000,      5500000000),
+  ('Bhutan',      'South Asia',          38394,      800000,      1700000000),
+  ('Brazil',      'South America',     8511965,   195000000,   1800000000000),
+  ('Canada',      'North America',     9984670,    35000000,   1600000000000),
+  ('China',       'Asia-Pacific',      9596961,  1380000000,   9500000000000),
+  ('Colombia',    'South America',     1141748,    49000000,    250000000000),
+  ('Cuba',        'Americas',           109884,    11500000,     55000000000),
+  ('Cyprus',      'Middle East',          9251,     1100000,     17000000000),
+  ('Denmark',     'Europe',              43094,     5500000,    220000000000),
+  ('Egypt',       'Middle East',       1001450,    82000000,    188000000000),
+  ('France',      'Europe',             551500,    64000000,   2200000000000),
+  ('Germany',     'Europe',             357022,    82000000,   2500000000000),
+  ('Greece',      'Europe',             131957,    10800000,    200000000000),
+  ('Iceland',     'Europe',             103000,      320000,     14000000000),
+  ('India',       'South Asia',        3287263,  1150000000,   1900000000000),
+  ('Ireland',     'Europe',              70273,     4700000,    160000000000),
+  ('Italy',       'Europe',             301338,    59000000,   1700000000000),
+  ('Lybia',       'Africa',            1759540,     6300000,     50000000000),
+  ('Maldives',    'South Asia',            298,      400000,      2000000000),
+  ('Mexico',      'North America',     1964375,   120000000,   1000000000000),
+  ('Nauru',       'Asia-Pacific',           21,        9900,             NULL),
+  ('Nepal',       'South Asia',         147181,    28000000,     17000000000),
+  ('Netherlands', 'Europe',              41850,    16500000,    670000000000),
+  ('Norway',      'Europe',             385207,     5000000,    280000000000),
+  ('Pakistan',    'South Asia',         881912,   185000000,    220000000000),
+  ('Poland',      'Europe',             312685,    38000000,    400000000000),
+  ('Portugal',    'Europe',              92090,    10500000,    180000000000),
+  ('Russia',      'Eurasia',          17075200,   142000000,   1200000000000),
+  ('South Africa','Africa',            1219090,    49000000,    220000000000),
+  ('Spain',       'Europe',             505992,    47000000,   1100000000000),
+  ('Sri Lanka',   'South Asia',          65610,    20000000,     50000000000),
+  ('Sweden',      'Europe',             449964,     9800000,    340000000000),
+  ('Switzerland', 'Europe',              41277,     7800000,    400000000000),
+  ('Tunisia',     'Middle East',        163610,    10500000,     35000000000),
+  ('Turkey',      'Eurasia',            783562,    75000000,    800000000000),
+  ('United Kingdom','Europe',           242514,    59600000,   2022824000000),
+  ('United States','North America',    9363520,   325000000,  18500000000000),
+  ('Uzbekistan',  'Central Asia',       447000,    29500000,             NULL);
